@@ -95,6 +95,7 @@ Cleaner labels, new signs and Spanish didn't move the score at 2B, but a bigger 
 | [9. v2 dataset and labels](09_v2_dataset_and_labels/) | ✅ done | 6,000 labels in three languages, new signs ❓ 💭 🤔 ❔ 📍 🔁; 7% of a reviewed sample judged wrong ([dataset card](09_v2_dataset_and_labels/DATASET.md)) |
 | [10. v2 fine-tuning](10_v2_fine_tuning/) | ✅ done | v2 at 2B ties v1 (0.47); 4B scores 0.52 but wasn't kept; dev set only |
 | [11. v2 demo](11_demo_v2/) | ✅ done | The [live demo](https://emogist.esklab.com) runs v2, with a before/after compare view, a Spanish page and share links |
+| [12. Emoji decoder](12_decoder/) | ✅ done | Trained to read the emojis back, Qwen 2B ties Claude Haiku (0.48 vs 0.48) and beats the untrained model by 0.20; dev set only |
 
 ## What it cost
 

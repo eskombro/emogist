@@ -1,0 +1,20 @@
+{
+ "run": "qwen2b_decoder",
+ "direction": "emojis->sentence",
+ "base_model": "unsloth/Qwen3.5-2B",
+ "epochs": 3,
+ "batch_size": 4,
+ "accumulation_steps": 2,
+ "learning_rate": 0.0002,
+ "lora_rank": 16,
+ "max_length": 256,
+ "seed": 3407,
+ "system_prompt": "These emojis summarise an everyday sentence. Write that sentence in {language}. Answer with the sentence only.",
+ "validation_share": 0.1,
+ "split_seed": 42,
+ "train_sha256": "06e86375ba74d87ade35027e99ee0069d96790aa0e0e2a955535da4c700b94a1",
+ "best_epoch": 2.0,
+ "best_eval_loss": 0.8434159755706787,
+ "train_examples": 5400,
+ "validation_examples": 600
+}
