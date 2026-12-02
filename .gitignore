@@ -30,3 +30,5 @@ outputs/
 04_fine_tuning/runs/*/adapter/
 10_v2_fine_tuning/runs/*.zip
 10_v2_fine_tuning/runs/*/adapter/
+12_decoder/runs/*.zip
+12_decoder/runs/*/adapter/
